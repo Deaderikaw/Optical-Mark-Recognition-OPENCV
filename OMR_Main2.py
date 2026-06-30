@@ -5,7 +5,7 @@ import traceback
 import os
 
 webCamFeed = False
-pathImage = "3.jpg"
+pathImage = "foto3.jpg"
 
 # Ganti angka 1 sesuai index kamera iPhone/webcam Anda
 cap = cv2.VideoCapture(1)
